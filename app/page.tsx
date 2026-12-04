@@ -394,6 +394,11 @@ export default function HomePageEn() {
                 <strong>Media &amp; Links</strong>
               </h2>
               <ul className="mt-3 list-disc pl-6 text-neutral-800 text-sm sm:text-base">
+                <li>
+                  <a href="https://www.youtube.com/watch?v=4m10ciEpzpk" target="_blank" rel="noopener noreferrer" className="underline">
+                    <strong>TEDx WUSHS Youth Event video</strong>
+                  </a>
+                </li>
                 <li>Asahi Newspaper, Morning Edition, December 10, 2024 and December 22, 2024</li>
                 <li>
                   <a href="https://manabu.asahi.com/jsec/2024/actibook/?detailFlg=0&pNo=12" target="_blank" rel="noopener noreferrer" className="underline">

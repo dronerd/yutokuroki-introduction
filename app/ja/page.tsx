@@ -370,6 +370,11 @@ export default function HomePageJa() {
             <section className="mt-6">
               <h2 className="text-xl font-medium">メディア・リンク</h2>
               <ul className="mt-3 list-disc pl-6 text-neutral-800 text-sm sm:text-base">
+                <li>
+                  <a href="https://www.youtube.com/watch?v=4m10ciEpzpk" target="_blank" rel="noopener noreferrer" className="underline">
+                    <strong>TEDx WUSHS Youth Event 登壇動画</strong>
+                  </a>
+                </li>
                 <li>朝日新聞2024年12月10日朝刊、12月22日朝刊</li>
                 <li>
                   <a href="https://manabu.asahi.com/jsec/2024/actibook/?detailFlg=0&pNo=12" target="_blank" rel="noopener noreferrer" className="underline">
